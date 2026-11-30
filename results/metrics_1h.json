@@ -1,0 +1,23 @@
+{
+  "timeframe": "1h",
+  "stocks": 234,
+  "bars": 1087322,
+  "test_from": "2024-12-23 09:15:00",
+  "test_to": "2026-11-30 10:15:00",
+  "auc": 0.5389107734971943,
+  "accuracy": 0.5254888296061391,
+  "n_predictions": 625627,
+  "ic_mean": 0.06409667054960025,
+  "ic_t": 31.616494545691175,
+  "ic_hit_rate": 0.7207079646017699,
+  "baseline_reversal_ic": 0.02526597481455423,
+  "baseline_momentum_ic": -0.01248063909772134,
+  "gross_sharpe": 9.22405332326889,
+  "net_sharpe": -19.715894758701324,
+  "gross_bps_per_bar": 2.4869418144226074,
+  "net_bps_per_bar": -5.284698963165283,
+  "net_total_return_pct": -77.57772064208984,
+  "max_drawdown_pct": -77.60160827636719,
+  "hit_rate_net": 0.30690265486725665,
+  "random_control_net_sharpe": -42.03717041015625
+}
